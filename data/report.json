@@ -1,0 +1,4295 @@
+{
+  "schema_version": 1,
+  "dataset": "Synthetic order settlements",
+  "regression": {
+    "deliveries": 105,
+    "unique_events": 100,
+    "legacy_cents": 1359635,
+    "expected_cents": 1329950,
+    "overstatement_cents": 29685,
+    "guarded_cents": 1329950,
+    "passed": true
+  },
+  "phases": [
+    {
+      "phase": "initial",
+      "attempt_count": 126,
+      "counts": {
+        "accepted": 100,
+        "duplicate": 5,
+        "rejected": 21
+      },
+      "reasons": {
+        "posted": 100,
+        "exact_redelivery": 5,
+        "amount_mismatch": 6,
+        "invalid_payload": 4,
+        "event_id_conflict": 4,
+        "unknown_order": 3,
+        "already_settled": 4
+      },
+      "orders_total": 120,
+      "matched": 100,
+      "pending": 20,
+      "mismatch": 0,
+      "expected_cents": 1563540,
+      "settled_cents": 1329950,
+      "gap_cents": 233590,
+      "orders": [
+        {
+          "order_id": "ORD-0001",
+          "expected_cents": 3179,
+          "settled_cents": 3179,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0002",
+          "expected_cents": 4558,
+          "settled_cents": 4558,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0003",
+          "expected_cents": 5937,
+          "settled_cents": 5937,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0004",
+          "expected_cents": 7316,
+          "settled_cents": 7316,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0005",
+          "expected_cents": 8695,
+          "settled_cents": 8695,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0006",
+          "expected_cents": 10074,
+          "settled_cents": 10074,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0007",
+          "expected_cents": 11453,
+          "settled_cents": 11453,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0008",
+          "expected_cents": 12832,
+          "settled_cents": 12832,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0009",
+          "expected_cents": 14211,
+          "settled_cents": 14211,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0010",
+          "expected_cents": 15590,
+          "settled_cents": 15590,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0011",
+          "expected_cents": 16969,
+          "settled_cents": 16969,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0012",
+          "expected_cents": 18348,
+          "settled_cents": 18348,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0013",
+          "expected_cents": 19727,
+          "settled_cents": 19727,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0014",
+          "expected_cents": 21106,
+          "settled_cents": 21106,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0015",
+          "expected_cents": 22485,
+          "settled_cents": 22485,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0016",
+          "expected_cents": 23864,
+          "settled_cents": 23864,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0017",
+          "expected_cents": 2443,
+          "settled_cents": 2443,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0018",
+          "expected_cents": 3822,
+          "settled_cents": 3822,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0019",
+          "expected_cents": 5201,
+          "settled_cents": 5201,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0020",
+          "expected_cents": 6580,
+          "settled_cents": 6580,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0021",
+          "expected_cents": 7959,
+          "settled_cents": 7959,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0022",
+          "expected_cents": 9338,
+          "settled_cents": 9338,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0023",
+          "expected_cents": 10717,
+          "settled_cents": 10717,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0024",
+          "expected_cents": 12096,
+          "settled_cents": 12096,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0025",
+          "expected_cents": 13475,
+          "settled_cents": 13475,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0026",
+          "expected_cents": 14854,
+          "settled_cents": 14854,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0027",
+          "expected_cents": 16233,
+          "settled_cents": 16233,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0028",
+          "expected_cents": 17612,
+          "settled_cents": 17612,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0029",
+          "expected_cents": 18991,
+          "settled_cents": 18991,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0030",
+          "expected_cents": 20370,
+          "settled_cents": 20370,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0031",
+          "expected_cents": 21749,
+          "settled_cents": 21749,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0032",
+          "expected_cents": 23128,
+          "settled_cents": 23128,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0033",
+          "expected_cents": 24507,
+          "settled_cents": 24507,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0034",
+          "expected_cents": 3086,
+          "settled_cents": 3086,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0035",
+          "expected_cents": 4465,
+          "settled_cents": 4465,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0036",
+          "expected_cents": 5844,
+          "settled_cents": 5844,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0037",
+          "expected_cents": 7223,
+          "settled_cents": 7223,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0038",
+          "expected_cents": 8602,
+          "settled_cents": 8602,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0039",
+          "expected_cents": 9981,
+          "settled_cents": 9981,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0040",
+          "expected_cents": 11360,
+          "settled_cents": 11360,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0041",
+          "expected_cents": 12739,
+          "settled_cents": 12739,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0042",
+          "expected_cents": 14118,
+          "settled_cents": 14118,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0043",
+          "expected_cents": 15497,
+          "settled_cents": 15497,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0044",
+          "expected_cents": 16876,
+          "settled_cents": 16876,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0045",
+          "expected_cents": 18255,
+          "settled_cents": 18255,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0046",
+          "expected_cents": 19634,
+          "settled_cents": 19634,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0047",
+          "expected_cents": 21013,
+          "settled_cents": 21013,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0048",
+          "expected_cents": 22392,
+          "settled_cents": 22392,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0049",
+          "expected_cents": 23771,
+          "settled_cents": 23771,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0050",
+          "expected_cents": 2350,
+          "settled_cents": 2350,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0051",
+          "expected_cents": 3729,
+          "settled_cents": 3729,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0052",
+          "expected_cents": 5108,
+          "settled_cents": 5108,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0053",
+          "expected_cents": 6487,
+          "settled_cents": 6487,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0054",
+          "expected_cents": 7866,
+          "settled_cents": 7866,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0055",
+          "expected_cents": 9245,
+          "settled_cents": 9245,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0056",
+          "expected_cents": 10624,
+          "settled_cents": 10624,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0057",
+          "expected_cents": 12003,
+          "settled_cents": 12003,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0058",
+          "expected_cents": 13382,
+          "settled_cents": 13382,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0059",
+          "expected_cents": 14761,
+          "settled_cents": 14761,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0060",
+          "expected_cents": 16140,
+          "settled_cents": 16140,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0061",
+          "expected_cents": 17519,
+          "settled_cents": 17519,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0062",
+          "expected_cents": 18898,
+          "settled_cents": 18898,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0063",
+          "expected_cents": 20277,
+          "settled_cents": 20277,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0064",
+          "expected_cents": 21656,
+          "settled_cents": 21656,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0065",
+          "expected_cents": 23035,
+          "settled_cents": 23035,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0066",
+          "expected_cents": 24414,
+          "settled_cents": 24414,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0067",
+          "expected_cents": 2993,
+          "settled_cents": 2993,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0068",
+          "expected_cents": 4372,
+          "settled_cents": 4372,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0069",
+          "expected_cents": 5751,
+          "settled_cents": 5751,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0070",
+          "expected_cents": 7130,
+          "settled_cents": 7130,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0071",
+          "expected_cents": 8509,
+          "settled_cents": 8509,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0072",
+          "expected_cents": 9888,
+          "settled_cents": 9888,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0073",
+          "expected_cents": 11267,
+          "settled_cents": 11267,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0074",
+          "expected_cents": 12646,
+          "settled_cents": 12646,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0075",
+          "expected_cents": 14025,
+          "settled_cents": 14025,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0076",
+          "expected_cents": 15404,
+          "settled_cents": 15404,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0077",
+          "expected_cents": 16783,
+          "settled_cents": 16783,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0078",
+          "expected_cents": 18162,
+          "settled_cents": 18162,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0079",
+          "expected_cents": 19541,
+          "settled_cents": 19541,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0080",
+          "expected_cents": 20920,
+          "settled_cents": 20920,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0081",
+          "expected_cents": 22299,
+          "settled_cents": 22299,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0082",
+          "expected_cents": 23678,
+          "settled_cents": 23678,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0083",
+          "expected_cents": 2257,
+          "settled_cents": 2257,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0084",
+          "expected_cents": 3636,
+          "settled_cents": 3636,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0085",
+          "expected_cents": 5015,
+          "settled_cents": 5015,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0086",
+          "expected_cents": 6394,
+          "settled_cents": 6394,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0087",
+          "expected_cents": 7773,
+          "settled_cents": 7773,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0088",
+          "expected_cents": 9152,
+          "settled_cents": 9152,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0089",
+          "expected_cents": 10531,
+          "settled_cents": 10531,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0090",
+          "expected_cents": 11910,
+          "settled_cents": 11910,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0091",
+          "expected_cents": 13289,
+          "settled_cents": 13289,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0092",
+          "expected_cents": 14668,
+          "settled_cents": 14668,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0093",
+          "expected_cents": 16047,
+          "settled_cents": 16047,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0094",
+          "expected_cents": 17426,
+          "settled_cents": 17426,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0095",
+          "expected_cents": 18805,
+          "settled_cents": 18805,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0096",
+          "expected_cents": 20184,
+          "settled_cents": 20184,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0097",
+          "expected_cents": 21563,
+          "settled_cents": 21563,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0098",
+          "expected_cents": 22942,
+          "settled_cents": 22942,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0099",
+          "expected_cents": 24321,
+          "settled_cents": 24321,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0100",
+          "expected_cents": 2900,
+          "settled_cents": 2900,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0101",
+          "expected_cents": 4279,
+          "settled_cents": null,
+          "status": "pending"
+        },
+        {
+          "order_id": "ORD-0102",
+          "expected_cents": 5658,
+          "settled_cents": null,
+          "status": "pending"
+        },
+        {
+          "order_id": "ORD-0103",
+          "expected_cents": 7037,
+          "settled_cents": null,
+          "status": "pending"
+        },
+        {
+          "order_id": "ORD-0104",
+          "expected_cents": 8416,
+          "settled_cents": null,
+          "status": "pending"
+        },
+        {
+          "order_id": "ORD-0105",
+          "expected_cents": 9795,
+          "settled_cents": null,
+          "status": "pending"
+        },
+        {
+          "order_id": "ORD-0106",
+          "expected_cents": 11174,
+          "settled_cents": null,
+          "status": "pending"
+        },
+        {
+          "order_id": "ORD-0107",
+          "expected_cents": 12553,
+          "settled_cents": null,
+          "status": "pending"
+        },
+        {
+          "order_id": "ORD-0108",
+          "expected_cents": 13932,
+          "settled_cents": null,
+          "status": "pending"
+        },
+        {
+          "order_id": "ORD-0109",
+          "expected_cents": 15311,
+          "settled_cents": null,
+          "status": "pending"
+        },
+        {
+          "order_id": "ORD-0110",
+          "expected_cents": 16690,
+          "settled_cents": null,
+          "status": "pending"
+        },
+        {
+          "order_id": "ORD-0111",
+          "expected_cents": 18069,
+          "settled_cents": null,
+          "status": "pending"
+        },
+        {
+          "order_id": "ORD-0112",
+          "expected_cents": 19448,
+          "settled_cents": null,
+          "status": "pending"
+        },
+        {
+          "order_id": "ORD-0113",
+          "expected_cents": 20827,
+          "settled_cents": null,
+          "status": "pending"
+        },
+        {
+          "order_id": "ORD-0114",
+          "expected_cents": 22206,
+          "settled_cents": null,
+          "status": "pending"
+        },
+        {
+          "order_id": "ORD-0115",
+          "expected_cents": 23585,
+          "settled_cents": null,
+          "status": "pending"
+        },
+        {
+          "order_id": "ORD-0116",
+          "expected_cents": 2164,
+          "settled_cents": null,
+          "status": "pending"
+        },
+        {
+          "order_id": "ORD-0117",
+          "expected_cents": 3543,
+          "settled_cents": null,
+          "status": "pending"
+        },
+        {
+          "order_id": "ORD-0118",
+          "expected_cents": 4922,
+          "settled_cents": null,
+          "status": "pending"
+        },
+        {
+          "order_id": "ORD-0119",
+          "expected_cents": 6301,
+          "settled_cents": null,
+          "status": "pending"
+        },
+        {
+          "order_id": "ORD-0120",
+          "expected_cents": 7680,
+          "settled_cents": null,
+          "status": "pending"
+        }
+      ],
+      "attempts": [
+        {
+          "event_id": "base-0001",
+          "order_id": "ORD-0001",
+          "amount_cents": 3179,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0002",
+          "order_id": "ORD-0002",
+          "amount_cents": 4558,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0003",
+          "order_id": "ORD-0003",
+          "amount_cents": 5937,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0004",
+          "order_id": "ORD-0004",
+          "amount_cents": 7316,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0005",
+          "order_id": "ORD-0005",
+          "amount_cents": 8695,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0006",
+          "order_id": "ORD-0006",
+          "amount_cents": 10074,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0007",
+          "order_id": "ORD-0007",
+          "amount_cents": 11453,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0008",
+          "order_id": "ORD-0008",
+          "amount_cents": 12832,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0009",
+          "order_id": "ORD-0009",
+          "amount_cents": 14211,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0010",
+          "order_id": "ORD-0010",
+          "amount_cents": 15590,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0011",
+          "order_id": "ORD-0011",
+          "amount_cents": 16969,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0012",
+          "order_id": "ORD-0012",
+          "amount_cents": 18348,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0013",
+          "order_id": "ORD-0013",
+          "amount_cents": 19727,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0014",
+          "order_id": "ORD-0014",
+          "amount_cents": 21106,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0015",
+          "order_id": "ORD-0015",
+          "amount_cents": 22485,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0016",
+          "order_id": "ORD-0016",
+          "amount_cents": 23864,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0017",
+          "order_id": "ORD-0017",
+          "amount_cents": 2443,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0018",
+          "order_id": "ORD-0018",
+          "amount_cents": 3822,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0019",
+          "order_id": "ORD-0019",
+          "amount_cents": 5201,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0020",
+          "order_id": "ORD-0020",
+          "amount_cents": 6580,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0021",
+          "order_id": "ORD-0021",
+          "amount_cents": 7959,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0022",
+          "order_id": "ORD-0022",
+          "amount_cents": 9338,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0023",
+          "order_id": "ORD-0023",
+          "amount_cents": 10717,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0024",
+          "order_id": "ORD-0024",
+          "amount_cents": 12096,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0025",
+          "order_id": "ORD-0025",
+          "amount_cents": 13475,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0026",
+          "order_id": "ORD-0026",
+          "amount_cents": 14854,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0027",
+          "order_id": "ORD-0027",
+          "amount_cents": 16233,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0028",
+          "order_id": "ORD-0028",
+          "amount_cents": 17612,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0029",
+          "order_id": "ORD-0029",
+          "amount_cents": 18991,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0030",
+          "order_id": "ORD-0030",
+          "amount_cents": 20370,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0031",
+          "order_id": "ORD-0031",
+          "amount_cents": 21749,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0032",
+          "order_id": "ORD-0032",
+          "amount_cents": 23128,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0033",
+          "order_id": "ORD-0033",
+          "amount_cents": 24507,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0034",
+          "order_id": "ORD-0034",
+          "amount_cents": 3086,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0035",
+          "order_id": "ORD-0035",
+          "amount_cents": 4465,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0036",
+          "order_id": "ORD-0036",
+          "amount_cents": 5844,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0037",
+          "order_id": "ORD-0037",
+          "amount_cents": 7223,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0038",
+          "order_id": "ORD-0038",
+          "amount_cents": 8602,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0039",
+          "order_id": "ORD-0039",
+          "amount_cents": 9981,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0040",
+          "order_id": "ORD-0040",
+          "amount_cents": 11360,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0041",
+          "order_id": "ORD-0041",
+          "amount_cents": 12739,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0042",
+          "order_id": "ORD-0042",
+          "amount_cents": 14118,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0043",
+          "order_id": "ORD-0043",
+          "amount_cents": 15497,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0044",
+          "order_id": "ORD-0044",
+          "amount_cents": 16876,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0045",
+          "order_id": "ORD-0045",
+          "amount_cents": 18255,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0046",
+          "order_id": "ORD-0046",
+          "amount_cents": 19634,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0047",
+          "order_id": "ORD-0047",
+          "amount_cents": 21013,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0048",
+          "order_id": "ORD-0048",
+          "amount_cents": 22392,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0049",
+          "order_id": "ORD-0049",
+          "amount_cents": 23771,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0050",
+          "order_id": "ORD-0050",
+          "amount_cents": 2350,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0051",
+          "order_id": "ORD-0051",
+          "amount_cents": 3729,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0052",
+          "order_id": "ORD-0052",
+          "amount_cents": 5108,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0053",
+          "order_id": "ORD-0053",
+          "amount_cents": 6487,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0054",
+          "order_id": "ORD-0054",
+          "amount_cents": 7866,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0055",
+          "order_id": "ORD-0055",
+          "amount_cents": 9245,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0056",
+          "order_id": "ORD-0056",
+          "amount_cents": 10624,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0057",
+          "order_id": "ORD-0057",
+          "amount_cents": 12003,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0058",
+          "order_id": "ORD-0058",
+          "amount_cents": 13382,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0059",
+          "order_id": "ORD-0059",
+          "amount_cents": 14761,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0060",
+          "order_id": "ORD-0060",
+          "amount_cents": 16140,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0061",
+          "order_id": "ORD-0061",
+          "amount_cents": 17519,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0062",
+          "order_id": "ORD-0062",
+          "amount_cents": 18898,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0063",
+          "order_id": "ORD-0063",
+          "amount_cents": 20277,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0064",
+          "order_id": "ORD-0064",
+          "amount_cents": 21656,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0065",
+          "order_id": "ORD-0065",
+          "amount_cents": 23035,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0066",
+          "order_id": "ORD-0066",
+          "amount_cents": 24414,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0067",
+          "order_id": "ORD-0067",
+          "amount_cents": 2993,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0068",
+          "order_id": "ORD-0068",
+          "amount_cents": 4372,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0069",
+          "order_id": "ORD-0069",
+          "amount_cents": 5751,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0070",
+          "order_id": "ORD-0070",
+          "amount_cents": 7130,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0071",
+          "order_id": "ORD-0071",
+          "amount_cents": 8509,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0072",
+          "order_id": "ORD-0072",
+          "amount_cents": 9888,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0073",
+          "order_id": "ORD-0073",
+          "amount_cents": 11267,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0074",
+          "order_id": "ORD-0074",
+          "amount_cents": 12646,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0075",
+          "order_id": "ORD-0075",
+          "amount_cents": 14025,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0076",
+          "order_id": "ORD-0076",
+          "amount_cents": 15404,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0077",
+          "order_id": "ORD-0077",
+          "amount_cents": 16783,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0078",
+          "order_id": "ORD-0078",
+          "amount_cents": 18162,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0079",
+          "order_id": "ORD-0079",
+          "amount_cents": 19541,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0080",
+          "order_id": "ORD-0080",
+          "amount_cents": 20920,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0081",
+          "order_id": "ORD-0081",
+          "amount_cents": 22299,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0082",
+          "order_id": "ORD-0082",
+          "amount_cents": 23678,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0083",
+          "order_id": "ORD-0083",
+          "amount_cents": 2257,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0084",
+          "order_id": "ORD-0084",
+          "amount_cents": 3636,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0085",
+          "order_id": "ORD-0085",
+          "amount_cents": 5015,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0086",
+          "order_id": "ORD-0086",
+          "amount_cents": 6394,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0087",
+          "order_id": "ORD-0087",
+          "amount_cents": 7773,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0088",
+          "order_id": "ORD-0088",
+          "amount_cents": 9152,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0089",
+          "order_id": "ORD-0089",
+          "amount_cents": 10531,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0090",
+          "order_id": "ORD-0090",
+          "amount_cents": 11910,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0091",
+          "order_id": "ORD-0091",
+          "amount_cents": 13289,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0092",
+          "order_id": "ORD-0092",
+          "amount_cents": 14668,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0093",
+          "order_id": "ORD-0093",
+          "amount_cents": 16047,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0094",
+          "order_id": "ORD-0094",
+          "amount_cents": 17426,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0095",
+          "order_id": "ORD-0095",
+          "amount_cents": 18805,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0096",
+          "order_id": "ORD-0096",
+          "amount_cents": 20184,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0097",
+          "order_id": "ORD-0097",
+          "amount_cents": 21563,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0098",
+          "order_id": "ORD-0098",
+          "amount_cents": 22942,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0099",
+          "order_id": "ORD-0099",
+          "amount_cents": 24321,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0100",
+          "order_id": "ORD-0100",
+          "amount_cents": 2900,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "base-0001",
+          "order_id": "ORD-0001",
+          "amount_cents": 3179,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0002",
+          "order_id": "ORD-0002",
+          "amount_cents": 4558,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0003",
+          "order_id": "ORD-0003",
+          "amount_cents": 5937,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0004",
+          "order_id": "ORD-0004",
+          "amount_cents": 7316,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0005",
+          "order_id": "ORD-0005",
+          "amount_cents": 8695,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "bad-amount-0111",
+          "order_id": "ORD-0111",
+          "amount_cents": 18319,
+          "outcome": "rejected",
+          "reason": "amount_mismatch"
+        },
+        {
+          "event_id": "bad-amount-0112",
+          "order_id": "ORD-0112",
+          "amount_cents": 19698,
+          "outcome": "rejected",
+          "reason": "amount_mismatch"
+        },
+        {
+          "event_id": "bad-amount-0113",
+          "order_id": "ORD-0113",
+          "amount_cents": 21077,
+          "outcome": "rejected",
+          "reason": "amount_mismatch"
+        },
+        {
+          "event_id": "bad-amount-0114",
+          "order_id": "ORD-0114",
+          "amount_cents": 22456,
+          "outcome": "rejected",
+          "reason": "amount_mismatch"
+        },
+        {
+          "event_id": "bad-amount-0115",
+          "order_id": "ORD-0115",
+          "amount_cents": 23835,
+          "outcome": "rejected",
+          "reason": "amount_mismatch"
+        },
+        {
+          "event_id": "bad-amount-0116",
+          "order_id": "ORD-0116",
+          "amount_cents": 2414,
+          "outcome": "rejected",
+          "reason": "amount_mismatch"
+        },
+        {
+          "event_id": "invalid-0117",
+          "order_id": "ORD-0117",
+          "amount_cents": -100,
+          "outcome": "rejected",
+          "reason": "invalid_payload"
+        },
+        {
+          "event_id": "invalid-0118",
+          "order_id": "ORD-0118",
+          "amount_cents": -100,
+          "outcome": "rejected",
+          "reason": "invalid_payload"
+        },
+        {
+          "event_id": "invalid-0119",
+          "order_id": "ORD-0119",
+          "amount_cents": -100,
+          "outcome": "rejected",
+          "reason": "invalid_payload"
+        },
+        {
+          "event_id": "invalid-0120",
+          "order_id": "ORD-0120",
+          "amount_cents": -100,
+          "outcome": "rejected",
+          "reason": "invalid_payload"
+        },
+        {
+          "event_id": "base-0006",
+          "order_id": "ORD-0006",
+          "amount_cents": 10174,
+          "outcome": "rejected",
+          "reason": "event_id_conflict"
+        },
+        {
+          "event_id": "base-0007",
+          "order_id": "ORD-0007",
+          "amount_cents": 11553,
+          "outcome": "rejected",
+          "reason": "event_id_conflict"
+        },
+        {
+          "event_id": "base-0008",
+          "order_id": "ORD-0008",
+          "amount_cents": 12932,
+          "outcome": "rejected",
+          "reason": "event_id_conflict"
+        },
+        {
+          "event_id": "base-0009",
+          "order_id": "ORD-0009",
+          "amount_cents": 14311,
+          "outcome": "rejected",
+          "reason": "event_id_conflict"
+        },
+        {
+          "event_id": "unknown-0121",
+          "order_id": "UNKNOWN-0121",
+          "amount_cents": 9059,
+          "outcome": "rejected",
+          "reason": "unknown_order"
+        },
+        {
+          "event_id": "unknown-0122",
+          "order_id": "UNKNOWN-0122",
+          "amount_cents": 10438,
+          "outcome": "rejected",
+          "reason": "unknown_order"
+        },
+        {
+          "event_id": "unknown-0123",
+          "order_id": "UNKNOWN-0123",
+          "amount_cents": 11817,
+          "outcome": "rejected",
+          "reason": "unknown_order"
+        },
+        {
+          "event_id": "second-0010",
+          "order_id": "ORD-0010",
+          "amount_cents": 15590,
+          "outcome": "rejected",
+          "reason": "already_settled"
+        },
+        {
+          "event_id": "second-0011",
+          "order_id": "ORD-0011",
+          "amount_cents": 16969,
+          "outcome": "rejected",
+          "reason": "already_settled"
+        },
+        {
+          "event_id": "second-0012",
+          "order_id": "ORD-0012",
+          "amount_cents": 18348,
+          "outcome": "rejected",
+          "reason": "already_settled"
+        },
+        {
+          "event_id": "second-0013",
+          "order_id": "ORD-0013",
+          "amount_cents": 19727,
+          "outcome": "rejected",
+          "reason": "already_settled"
+        }
+      ]
+    },
+    {
+      "phase": "recovery",
+      "attempt_count": 20,
+      "counts": {
+        "accepted": 20,
+        "duplicate": 0,
+        "rejected": 0
+      },
+      "reasons": {
+        "posted": 20
+      },
+      "orders_total": 120,
+      "matched": 120,
+      "pending": 0,
+      "mismatch": 0,
+      "expected_cents": 1563540,
+      "settled_cents": 1563540,
+      "gap_cents": 0,
+      "orders": [
+        {
+          "order_id": "ORD-0001",
+          "expected_cents": 3179,
+          "settled_cents": 3179,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0002",
+          "expected_cents": 4558,
+          "settled_cents": 4558,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0003",
+          "expected_cents": 5937,
+          "settled_cents": 5937,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0004",
+          "expected_cents": 7316,
+          "settled_cents": 7316,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0005",
+          "expected_cents": 8695,
+          "settled_cents": 8695,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0006",
+          "expected_cents": 10074,
+          "settled_cents": 10074,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0007",
+          "expected_cents": 11453,
+          "settled_cents": 11453,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0008",
+          "expected_cents": 12832,
+          "settled_cents": 12832,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0009",
+          "expected_cents": 14211,
+          "settled_cents": 14211,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0010",
+          "expected_cents": 15590,
+          "settled_cents": 15590,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0011",
+          "expected_cents": 16969,
+          "settled_cents": 16969,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0012",
+          "expected_cents": 18348,
+          "settled_cents": 18348,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0013",
+          "expected_cents": 19727,
+          "settled_cents": 19727,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0014",
+          "expected_cents": 21106,
+          "settled_cents": 21106,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0015",
+          "expected_cents": 22485,
+          "settled_cents": 22485,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0016",
+          "expected_cents": 23864,
+          "settled_cents": 23864,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0017",
+          "expected_cents": 2443,
+          "settled_cents": 2443,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0018",
+          "expected_cents": 3822,
+          "settled_cents": 3822,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0019",
+          "expected_cents": 5201,
+          "settled_cents": 5201,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0020",
+          "expected_cents": 6580,
+          "settled_cents": 6580,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0021",
+          "expected_cents": 7959,
+          "settled_cents": 7959,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0022",
+          "expected_cents": 9338,
+          "settled_cents": 9338,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0023",
+          "expected_cents": 10717,
+          "settled_cents": 10717,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0024",
+          "expected_cents": 12096,
+          "settled_cents": 12096,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0025",
+          "expected_cents": 13475,
+          "settled_cents": 13475,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0026",
+          "expected_cents": 14854,
+          "settled_cents": 14854,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0027",
+          "expected_cents": 16233,
+          "settled_cents": 16233,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0028",
+          "expected_cents": 17612,
+          "settled_cents": 17612,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0029",
+          "expected_cents": 18991,
+          "settled_cents": 18991,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0030",
+          "expected_cents": 20370,
+          "settled_cents": 20370,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0031",
+          "expected_cents": 21749,
+          "settled_cents": 21749,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0032",
+          "expected_cents": 23128,
+          "settled_cents": 23128,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0033",
+          "expected_cents": 24507,
+          "settled_cents": 24507,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0034",
+          "expected_cents": 3086,
+          "settled_cents": 3086,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0035",
+          "expected_cents": 4465,
+          "settled_cents": 4465,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0036",
+          "expected_cents": 5844,
+          "settled_cents": 5844,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0037",
+          "expected_cents": 7223,
+          "settled_cents": 7223,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0038",
+          "expected_cents": 8602,
+          "settled_cents": 8602,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0039",
+          "expected_cents": 9981,
+          "settled_cents": 9981,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0040",
+          "expected_cents": 11360,
+          "settled_cents": 11360,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0041",
+          "expected_cents": 12739,
+          "settled_cents": 12739,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0042",
+          "expected_cents": 14118,
+          "settled_cents": 14118,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0043",
+          "expected_cents": 15497,
+          "settled_cents": 15497,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0044",
+          "expected_cents": 16876,
+          "settled_cents": 16876,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0045",
+          "expected_cents": 18255,
+          "settled_cents": 18255,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0046",
+          "expected_cents": 19634,
+          "settled_cents": 19634,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0047",
+          "expected_cents": 21013,
+          "settled_cents": 21013,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0048",
+          "expected_cents": 22392,
+          "settled_cents": 22392,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0049",
+          "expected_cents": 23771,
+          "settled_cents": 23771,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0050",
+          "expected_cents": 2350,
+          "settled_cents": 2350,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0051",
+          "expected_cents": 3729,
+          "settled_cents": 3729,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0052",
+          "expected_cents": 5108,
+          "settled_cents": 5108,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0053",
+          "expected_cents": 6487,
+          "settled_cents": 6487,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0054",
+          "expected_cents": 7866,
+          "settled_cents": 7866,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0055",
+          "expected_cents": 9245,
+          "settled_cents": 9245,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0056",
+          "expected_cents": 10624,
+          "settled_cents": 10624,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0057",
+          "expected_cents": 12003,
+          "settled_cents": 12003,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0058",
+          "expected_cents": 13382,
+          "settled_cents": 13382,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0059",
+          "expected_cents": 14761,
+          "settled_cents": 14761,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0060",
+          "expected_cents": 16140,
+          "settled_cents": 16140,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0061",
+          "expected_cents": 17519,
+          "settled_cents": 17519,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0062",
+          "expected_cents": 18898,
+          "settled_cents": 18898,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0063",
+          "expected_cents": 20277,
+          "settled_cents": 20277,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0064",
+          "expected_cents": 21656,
+          "settled_cents": 21656,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0065",
+          "expected_cents": 23035,
+          "settled_cents": 23035,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0066",
+          "expected_cents": 24414,
+          "settled_cents": 24414,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0067",
+          "expected_cents": 2993,
+          "settled_cents": 2993,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0068",
+          "expected_cents": 4372,
+          "settled_cents": 4372,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0069",
+          "expected_cents": 5751,
+          "settled_cents": 5751,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0070",
+          "expected_cents": 7130,
+          "settled_cents": 7130,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0071",
+          "expected_cents": 8509,
+          "settled_cents": 8509,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0072",
+          "expected_cents": 9888,
+          "settled_cents": 9888,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0073",
+          "expected_cents": 11267,
+          "settled_cents": 11267,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0074",
+          "expected_cents": 12646,
+          "settled_cents": 12646,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0075",
+          "expected_cents": 14025,
+          "settled_cents": 14025,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0076",
+          "expected_cents": 15404,
+          "settled_cents": 15404,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0077",
+          "expected_cents": 16783,
+          "settled_cents": 16783,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0078",
+          "expected_cents": 18162,
+          "settled_cents": 18162,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0079",
+          "expected_cents": 19541,
+          "settled_cents": 19541,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0080",
+          "expected_cents": 20920,
+          "settled_cents": 20920,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0081",
+          "expected_cents": 22299,
+          "settled_cents": 22299,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0082",
+          "expected_cents": 23678,
+          "settled_cents": 23678,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0083",
+          "expected_cents": 2257,
+          "settled_cents": 2257,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0084",
+          "expected_cents": 3636,
+          "settled_cents": 3636,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0085",
+          "expected_cents": 5015,
+          "settled_cents": 5015,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0086",
+          "expected_cents": 6394,
+          "settled_cents": 6394,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0087",
+          "expected_cents": 7773,
+          "settled_cents": 7773,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0088",
+          "expected_cents": 9152,
+          "settled_cents": 9152,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0089",
+          "expected_cents": 10531,
+          "settled_cents": 10531,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0090",
+          "expected_cents": 11910,
+          "settled_cents": 11910,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0091",
+          "expected_cents": 13289,
+          "settled_cents": 13289,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0092",
+          "expected_cents": 14668,
+          "settled_cents": 14668,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0093",
+          "expected_cents": 16047,
+          "settled_cents": 16047,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0094",
+          "expected_cents": 17426,
+          "settled_cents": 17426,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0095",
+          "expected_cents": 18805,
+          "settled_cents": 18805,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0096",
+          "expected_cents": 20184,
+          "settled_cents": 20184,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0097",
+          "expected_cents": 21563,
+          "settled_cents": 21563,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0098",
+          "expected_cents": 22942,
+          "settled_cents": 22942,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0099",
+          "expected_cents": 24321,
+          "settled_cents": 24321,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0100",
+          "expected_cents": 2900,
+          "settled_cents": 2900,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0101",
+          "expected_cents": 4279,
+          "settled_cents": 4279,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0102",
+          "expected_cents": 5658,
+          "settled_cents": 5658,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0103",
+          "expected_cents": 7037,
+          "settled_cents": 7037,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0104",
+          "expected_cents": 8416,
+          "settled_cents": 8416,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0105",
+          "expected_cents": 9795,
+          "settled_cents": 9795,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0106",
+          "expected_cents": 11174,
+          "settled_cents": 11174,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0107",
+          "expected_cents": 12553,
+          "settled_cents": 12553,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0108",
+          "expected_cents": 13932,
+          "settled_cents": 13932,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0109",
+          "expected_cents": 15311,
+          "settled_cents": 15311,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0110",
+          "expected_cents": 16690,
+          "settled_cents": 16690,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0111",
+          "expected_cents": 18069,
+          "settled_cents": 18069,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0112",
+          "expected_cents": 19448,
+          "settled_cents": 19448,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0113",
+          "expected_cents": 20827,
+          "settled_cents": 20827,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0114",
+          "expected_cents": 22206,
+          "settled_cents": 22206,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0115",
+          "expected_cents": 23585,
+          "settled_cents": 23585,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0116",
+          "expected_cents": 2164,
+          "settled_cents": 2164,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0117",
+          "expected_cents": 3543,
+          "settled_cents": 3543,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0118",
+          "expected_cents": 4922,
+          "settled_cents": 4922,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0119",
+          "expected_cents": 6301,
+          "settled_cents": 6301,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0120",
+          "expected_cents": 7680,
+          "settled_cents": 7680,
+          "status": "matched"
+        }
+      ],
+      "attempts": [
+        {
+          "event_id": "recovered-0101",
+          "order_id": "ORD-0101",
+          "amount_cents": 4279,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "recovered-0102",
+          "order_id": "ORD-0102",
+          "amount_cents": 5658,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "recovered-0103",
+          "order_id": "ORD-0103",
+          "amount_cents": 7037,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "recovered-0104",
+          "order_id": "ORD-0104",
+          "amount_cents": 8416,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "recovered-0105",
+          "order_id": "ORD-0105",
+          "amount_cents": 9795,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "recovered-0106",
+          "order_id": "ORD-0106",
+          "amount_cents": 11174,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "recovered-0107",
+          "order_id": "ORD-0107",
+          "amount_cents": 12553,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "recovered-0108",
+          "order_id": "ORD-0108",
+          "amount_cents": 13932,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "recovered-0109",
+          "order_id": "ORD-0109",
+          "amount_cents": 15311,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "recovered-0110",
+          "order_id": "ORD-0110",
+          "amount_cents": 16690,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "recovered-0111",
+          "order_id": "ORD-0111",
+          "amount_cents": 18069,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "recovered-0112",
+          "order_id": "ORD-0112",
+          "amount_cents": 19448,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "recovered-0113",
+          "order_id": "ORD-0113",
+          "amount_cents": 20827,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "recovered-0114",
+          "order_id": "ORD-0114",
+          "amount_cents": 22206,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "recovered-0115",
+          "order_id": "ORD-0115",
+          "amount_cents": 23585,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "recovered-0116",
+          "order_id": "ORD-0116",
+          "amount_cents": 2164,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "recovered-0117",
+          "order_id": "ORD-0117",
+          "amount_cents": 3543,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "recovered-0118",
+          "order_id": "ORD-0118",
+          "amount_cents": 4922,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "recovered-0119",
+          "order_id": "ORD-0119",
+          "amount_cents": 6301,
+          "outcome": "accepted",
+          "reason": "posted"
+        },
+        {
+          "event_id": "recovered-0120",
+          "order_id": "ORD-0120",
+          "amount_cents": 7680,
+          "outcome": "accepted",
+          "reason": "posted"
+        }
+      ]
+    },
+    {
+      "phase": "replay",
+      "attempt_count": 146,
+      "counts": {
+        "accepted": 0,
+        "duplicate": 142,
+        "rejected": 4
+      },
+      "reasons": {
+        "exact_redelivery": 142,
+        "event_id_conflict": 4
+      },
+      "orders_total": 120,
+      "matched": 120,
+      "pending": 0,
+      "mismatch": 0,
+      "expected_cents": 1563540,
+      "settled_cents": 1563540,
+      "gap_cents": 0,
+      "orders": [
+        {
+          "order_id": "ORD-0001",
+          "expected_cents": 3179,
+          "settled_cents": 3179,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0002",
+          "expected_cents": 4558,
+          "settled_cents": 4558,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0003",
+          "expected_cents": 5937,
+          "settled_cents": 5937,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0004",
+          "expected_cents": 7316,
+          "settled_cents": 7316,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0005",
+          "expected_cents": 8695,
+          "settled_cents": 8695,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0006",
+          "expected_cents": 10074,
+          "settled_cents": 10074,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0007",
+          "expected_cents": 11453,
+          "settled_cents": 11453,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0008",
+          "expected_cents": 12832,
+          "settled_cents": 12832,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0009",
+          "expected_cents": 14211,
+          "settled_cents": 14211,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0010",
+          "expected_cents": 15590,
+          "settled_cents": 15590,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0011",
+          "expected_cents": 16969,
+          "settled_cents": 16969,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0012",
+          "expected_cents": 18348,
+          "settled_cents": 18348,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0013",
+          "expected_cents": 19727,
+          "settled_cents": 19727,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0014",
+          "expected_cents": 21106,
+          "settled_cents": 21106,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0015",
+          "expected_cents": 22485,
+          "settled_cents": 22485,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0016",
+          "expected_cents": 23864,
+          "settled_cents": 23864,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0017",
+          "expected_cents": 2443,
+          "settled_cents": 2443,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0018",
+          "expected_cents": 3822,
+          "settled_cents": 3822,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0019",
+          "expected_cents": 5201,
+          "settled_cents": 5201,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0020",
+          "expected_cents": 6580,
+          "settled_cents": 6580,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0021",
+          "expected_cents": 7959,
+          "settled_cents": 7959,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0022",
+          "expected_cents": 9338,
+          "settled_cents": 9338,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0023",
+          "expected_cents": 10717,
+          "settled_cents": 10717,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0024",
+          "expected_cents": 12096,
+          "settled_cents": 12096,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0025",
+          "expected_cents": 13475,
+          "settled_cents": 13475,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0026",
+          "expected_cents": 14854,
+          "settled_cents": 14854,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0027",
+          "expected_cents": 16233,
+          "settled_cents": 16233,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0028",
+          "expected_cents": 17612,
+          "settled_cents": 17612,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0029",
+          "expected_cents": 18991,
+          "settled_cents": 18991,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0030",
+          "expected_cents": 20370,
+          "settled_cents": 20370,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0031",
+          "expected_cents": 21749,
+          "settled_cents": 21749,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0032",
+          "expected_cents": 23128,
+          "settled_cents": 23128,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0033",
+          "expected_cents": 24507,
+          "settled_cents": 24507,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0034",
+          "expected_cents": 3086,
+          "settled_cents": 3086,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0035",
+          "expected_cents": 4465,
+          "settled_cents": 4465,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0036",
+          "expected_cents": 5844,
+          "settled_cents": 5844,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0037",
+          "expected_cents": 7223,
+          "settled_cents": 7223,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0038",
+          "expected_cents": 8602,
+          "settled_cents": 8602,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0039",
+          "expected_cents": 9981,
+          "settled_cents": 9981,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0040",
+          "expected_cents": 11360,
+          "settled_cents": 11360,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0041",
+          "expected_cents": 12739,
+          "settled_cents": 12739,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0042",
+          "expected_cents": 14118,
+          "settled_cents": 14118,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0043",
+          "expected_cents": 15497,
+          "settled_cents": 15497,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0044",
+          "expected_cents": 16876,
+          "settled_cents": 16876,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0045",
+          "expected_cents": 18255,
+          "settled_cents": 18255,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0046",
+          "expected_cents": 19634,
+          "settled_cents": 19634,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0047",
+          "expected_cents": 21013,
+          "settled_cents": 21013,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0048",
+          "expected_cents": 22392,
+          "settled_cents": 22392,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0049",
+          "expected_cents": 23771,
+          "settled_cents": 23771,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0050",
+          "expected_cents": 2350,
+          "settled_cents": 2350,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0051",
+          "expected_cents": 3729,
+          "settled_cents": 3729,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0052",
+          "expected_cents": 5108,
+          "settled_cents": 5108,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0053",
+          "expected_cents": 6487,
+          "settled_cents": 6487,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0054",
+          "expected_cents": 7866,
+          "settled_cents": 7866,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0055",
+          "expected_cents": 9245,
+          "settled_cents": 9245,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0056",
+          "expected_cents": 10624,
+          "settled_cents": 10624,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0057",
+          "expected_cents": 12003,
+          "settled_cents": 12003,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0058",
+          "expected_cents": 13382,
+          "settled_cents": 13382,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0059",
+          "expected_cents": 14761,
+          "settled_cents": 14761,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0060",
+          "expected_cents": 16140,
+          "settled_cents": 16140,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0061",
+          "expected_cents": 17519,
+          "settled_cents": 17519,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0062",
+          "expected_cents": 18898,
+          "settled_cents": 18898,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0063",
+          "expected_cents": 20277,
+          "settled_cents": 20277,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0064",
+          "expected_cents": 21656,
+          "settled_cents": 21656,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0065",
+          "expected_cents": 23035,
+          "settled_cents": 23035,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0066",
+          "expected_cents": 24414,
+          "settled_cents": 24414,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0067",
+          "expected_cents": 2993,
+          "settled_cents": 2993,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0068",
+          "expected_cents": 4372,
+          "settled_cents": 4372,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0069",
+          "expected_cents": 5751,
+          "settled_cents": 5751,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0070",
+          "expected_cents": 7130,
+          "settled_cents": 7130,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0071",
+          "expected_cents": 8509,
+          "settled_cents": 8509,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0072",
+          "expected_cents": 9888,
+          "settled_cents": 9888,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0073",
+          "expected_cents": 11267,
+          "settled_cents": 11267,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0074",
+          "expected_cents": 12646,
+          "settled_cents": 12646,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0075",
+          "expected_cents": 14025,
+          "settled_cents": 14025,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0076",
+          "expected_cents": 15404,
+          "settled_cents": 15404,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0077",
+          "expected_cents": 16783,
+          "settled_cents": 16783,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0078",
+          "expected_cents": 18162,
+          "settled_cents": 18162,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0079",
+          "expected_cents": 19541,
+          "settled_cents": 19541,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0080",
+          "expected_cents": 20920,
+          "settled_cents": 20920,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0081",
+          "expected_cents": 22299,
+          "settled_cents": 22299,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0082",
+          "expected_cents": 23678,
+          "settled_cents": 23678,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0083",
+          "expected_cents": 2257,
+          "settled_cents": 2257,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0084",
+          "expected_cents": 3636,
+          "settled_cents": 3636,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0085",
+          "expected_cents": 5015,
+          "settled_cents": 5015,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0086",
+          "expected_cents": 6394,
+          "settled_cents": 6394,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0087",
+          "expected_cents": 7773,
+          "settled_cents": 7773,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0088",
+          "expected_cents": 9152,
+          "settled_cents": 9152,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0089",
+          "expected_cents": 10531,
+          "settled_cents": 10531,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0090",
+          "expected_cents": 11910,
+          "settled_cents": 11910,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0091",
+          "expected_cents": 13289,
+          "settled_cents": 13289,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0092",
+          "expected_cents": 14668,
+          "settled_cents": 14668,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0093",
+          "expected_cents": 16047,
+          "settled_cents": 16047,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0094",
+          "expected_cents": 17426,
+          "settled_cents": 17426,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0095",
+          "expected_cents": 18805,
+          "settled_cents": 18805,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0096",
+          "expected_cents": 20184,
+          "settled_cents": 20184,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0097",
+          "expected_cents": 21563,
+          "settled_cents": 21563,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0098",
+          "expected_cents": 22942,
+          "settled_cents": 22942,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0099",
+          "expected_cents": 24321,
+          "settled_cents": 24321,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0100",
+          "expected_cents": 2900,
+          "settled_cents": 2900,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0101",
+          "expected_cents": 4279,
+          "settled_cents": 4279,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0102",
+          "expected_cents": 5658,
+          "settled_cents": 5658,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0103",
+          "expected_cents": 7037,
+          "settled_cents": 7037,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0104",
+          "expected_cents": 8416,
+          "settled_cents": 8416,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0105",
+          "expected_cents": 9795,
+          "settled_cents": 9795,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0106",
+          "expected_cents": 11174,
+          "settled_cents": 11174,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0107",
+          "expected_cents": 12553,
+          "settled_cents": 12553,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0108",
+          "expected_cents": 13932,
+          "settled_cents": 13932,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0109",
+          "expected_cents": 15311,
+          "settled_cents": 15311,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0110",
+          "expected_cents": 16690,
+          "settled_cents": 16690,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0111",
+          "expected_cents": 18069,
+          "settled_cents": 18069,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0112",
+          "expected_cents": 19448,
+          "settled_cents": 19448,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0113",
+          "expected_cents": 20827,
+          "settled_cents": 20827,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0114",
+          "expected_cents": 22206,
+          "settled_cents": 22206,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0115",
+          "expected_cents": 23585,
+          "settled_cents": 23585,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0116",
+          "expected_cents": 2164,
+          "settled_cents": 2164,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0117",
+          "expected_cents": 3543,
+          "settled_cents": 3543,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0118",
+          "expected_cents": 4922,
+          "settled_cents": 4922,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0119",
+          "expected_cents": 6301,
+          "settled_cents": 6301,
+          "status": "matched"
+        },
+        {
+          "order_id": "ORD-0120",
+          "expected_cents": 7680,
+          "settled_cents": 7680,
+          "status": "matched"
+        }
+      ],
+      "attempts": [
+        {
+          "event_id": "base-0001",
+          "order_id": "ORD-0001",
+          "amount_cents": 3179,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0002",
+          "order_id": "ORD-0002",
+          "amount_cents": 4558,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0003",
+          "order_id": "ORD-0003",
+          "amount_cents": 5937,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0004",
+          "order_id": "ORD-0004",
+          "amount_cents": 7316,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0005",
+          "order_id": "ORD-0005",
+          "amount_cents": 8695,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0006",
+          "order_id": "ORD-0006",
+          "amount_cents": 10074,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0007",
+          "order_id": "ORD-0007",
+          "amount_cents": 11453,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0008",
+          "order_id": "ORD-0008",
+          "amount_cents": 12832,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0009",
+          "order_id": "ORD-0009",
+          "amount_cents": 14211,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0010",
+          "order_id": "ORD-0010",
+          "amount_cents": 15590,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0011",
+          "order_id": "ORD-0011",
+          "amount_cents": 16969,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0012",
+          "order_id": "ORD-0012",
+          "amount_cents": 18348,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0013",
+          "order_id": "ORD-0013",
+          "amount_cents": 19727,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0014",
+          "order_id": "ORD-0014",
+          "amount_cents": 21106,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0015",
+          "order_id": "ORD-0015",
+          "amount_cents": 22485,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0016",
+          "order_id": "ORD-0016",
+          "amount_cents": 23864,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0017",
+          "order_id": "ORD-0017",
+          "amount_cents": 2443,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0018",
+          "order_id": "ORD-0018",
+          "amount_cents": 3822,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0019",
+          "order_id": "ORD-0019",
+          "amount_cents": 5201,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0020",
+          "order_id": "ORD-0020",
+          "amount_cents": 6580,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0021",
+          "order_id": "ORD-0021",
+          "amount_cents": 7959,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0022",
+          "order_id": "ORD-0022",
+          "amount_cents": 9338,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0023",
+          "order_id": "ORD-0023",
+          "amount_cents": 10717,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0024",
+          "order_id": "ORD-0024",
+          "amount_cents": 12096,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0025",
+          "order_id": "ORD-0025",
+          "amount_cents": 13475,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0026",
+          "order_id": "ORD-0026",
+          "amount_cents": 14854,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0027",
+          "order_id": "ORD-0027",
+          "amount_cents": 16233,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0028",
+          "order_id": "ORD-0028",
+          "amount_cents": 17612,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0029",
+          "order_id": "ORD-0029",
+          "amount_cents": 18991,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0030",
+          "order_id": "ORD-0030",
+          "amount_cents": 20370,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0031",
+          "order_id": "ORD-0031",
+          "amount_cents": 21749,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0032",
+          "order_id": "ORD-0032",
+          "amount_cents": 23128,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0033",
+          "order_id": "ORD-0033",
+          "amount_cents": 24507,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0034",
+          "order_id": "ORD-0034",
+          "amount_cents": 3086,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0035",
+          "order_id": "ORD-0035",
+          "amount_cents": 4465,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0036",
+          "order_id": "ORD-0036",
+          "amount_cents": 5844,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0037",
+          "order_id": "ORD-0037",
+          "amount_cents": 7223,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0038",
+          "order_id": "ORD-0038",
+          "amount_cents": 8602,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0039",
+          "order_id": "ORD-0039",
+          "amount_cents": 9981,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0040",
+          "order_id": "ORD-0040",
+          "amount_cents": 11360,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0041",
+          "order_id": "ORD-0041",
+          "amount_cents": 12739,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0042",
+          "order_id": "ORD-0042",
+          "amount_cents": 14118,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0043",
+          "order_id": "ORD-0043",
+          "amount_cents": 15497,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0044",
+          "order_id": "ORD-0044",
+          "amount_cents": 16876,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0045",
+          "order_id": "ORD-0045",
+          "amount_cents": 18255,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0046",
+          "order_id": "ORD-0046",
+          "amount_cents": 19634,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0047",
+          "order_id": "ORD-0047",
+          "amount_cents": 21013,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0048",
+          "order_id": "ORD-0048",
+          "amount_cents": 22392,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0049",
+          "order_id": "ORD-0049",
+          "amount_cents": 23771,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0050",
+          "order_id": "ORD-0050",
+          "amount_cents": 2350,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0051",
+          "order_id": "ORD-0051",
+          "amount_cents": 3729,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0052",
+          "order_id": "ORD-0052",
+          "amount_cents": 5108,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0053",
+          "order_id": "ORD-0053",
+          "amount_cents": 6487,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0054",
+          "order_id": "ORD-0054",
+          "amount_cents": 7866,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0055",
+          "order_id": "ORD-0055",
+          "amount_cents": 9245,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0056",
+          "order_id": "ORD-0056",
+          "amount_cents": 10624,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0057",
+          "order_id": "ORD-0057",
+          "amount_cents": 12003,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0058",
+          "order_id": "ORD-0058",
+          "amount_cents": 13382,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0059",
+          "order_id": "ORD-0059",
+          "amount_cents": 14761,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0060",
+          "order_id": "ORD-0060",
+          "amount_cents": 16140,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0061",
+          "order_id": "ORD-0061",
+          "amount_cents": 17519,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0062",
+          "order_id": "ORD-0062",
+          "amount_cents": 18898,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0063",
+          "order_id": "ORD-0063",
+          "amount_cents": 20277,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0064",
+          "order_id": "ORD-0064",
+          "amount_cents": 21656,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0065",
+          "order_id": "ORD-0065",
+          "amount_cents": 23035,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0066",
+          "order_id": "ORD-0066",
+          "amount_cents": 24414,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0067",
+          "order_id": "ORD-0067",
+          "amount_cents": 2993,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0068",
+          "order_id": "ORD-0068",
+          "amount_cents": 4372,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0069",
+          "order_id": "ORD-0069",
+          "amount_cents": 5751,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0070",
+          "order_id": "ORD-0070",
+          "amount_cents": 7130,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0071",
+          "order_id": "ORD-0071",
+          "amount_cents": 8509,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0072",
+          "order_id": "ORD-0072",
+          "amount_cents": 9888,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0073",
+          "order_id": "ORD-0073",
+          "amount_cents": 11267,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0074",
+          "order_id": "ORD-0074",
+          "amount_cents": 12646,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0075",
+          "order_id": "ORD-0075",
+          "amount_cents": 14025,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0076",
+          "order_id": "ORD-0076",
+          "amount_cents": 15404,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0077",
+          "order_id": "ORD-0077",
+          "amount_cents": 16783,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0078",
+          "order_id": "ORD-0078",
+          "amount_cents": 18162,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0079",
+          "order_id": "ORD-0079",
+          "amount_cents": 19541,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0080",
+          "order_id": "ORD-0080",
+          "amount_cents": 20920,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0081",
+          "order_id": "ORD-0081",
+          "amount_cents": 22299,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0082",
+          "order_id": "ORD-0082",
+          "amount_cents": 23678,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0083",
+          "order_id": "ORD-0083",
+          "amount_cents": 2257,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0084",
+          "order_id": "ORD-0084",
+          "amount_cents": 3636,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0085",
+          "order_id": "ORD-0085",
+          "amount_cents": 5015,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0086",
+          "order_id": "ORD-0086",
+          "amount_cents": 6394,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0087",
+          "order_id": "ORD-0087",
+          "amount_cents": 7773,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0088",
+          "order_id": "ORD-0088",
+          "amount_cents": 9152,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0089",
+          "order_id": "ORD-0089",
+          "amount_cents": 10531,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0090",
+          "order_id": "ORD-0090",
+          "amount_cents": 11910,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0091",
+          "order_id": "ORD-0091",
+          "amount_cents": 13289,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0092",
+          "order_id": "ORD-0092",
+          "amount_cents": 14668,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0093",
+          "order_id": "ORD-0093",
+          "amount_cents": 16047,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0094",
+          "order_id": "ORD-0094",
+          "amount_cents": 17426,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0095",
+          "order_id": "ORD-0095",
+          "amount_cents": 18805,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0096",
+          "order_id": "ORD-0096",
+          "amount_cents": 20184,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0097",
+          "order_id": "ORD-0097",
+          "amount_cents": 21563,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0098",
+          "order_id": "ORD-0098",
+          "amount_cents": 22942,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0099",
+          "order_id": "ORD-0099",
+          "amount_cents": 24321,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0100",
+          "order_id": "ORD-0100",
+          "amount_cents": 2900,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0001",
+          "order_id": "ORD-0001",
+          "amount_cents": 3179,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0002",
+          "order_id": "ORD-0002",
+          "amount_cents": 4558,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0003",
+          "order_id": "ORD-0003",
+          "amount_cents": 5937,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0004",
+          "order_id": "ORD-0004",
+          "amount_cents": 7316,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0005",
+          "order_id": "ORD-0005",
+          "amount_cents": 8695,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "bad-amount-0111",
+          "order_id": "ORD-0111",
+          "amount_cents": 18319,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "bad-amount-0112",
+          "order_id": "ORD-0112",
+          "amount_cents": 19698,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "bad-amount-0113",
+          "order_id": "ORD-0113",
+          "amount_cents": 21077,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "bad-amount-0114",
+          "order_id": "ORD-0114",
+          "amount_cents": 22456,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "bad-amount-0115",
+          "order_id": "ORD-0115",
+          "amount_cents": 23835,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "bad-amount-0116",
+          "order_id": "ORD-0116",
+          "amount_cents": 2414,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "invalid-0117",
+          "order_id": "ORD-0117",
+          "amount_cents": -100,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "invalid-0118",
+          "order_id": "ORD-0118",
+          "amount_cents": -100,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "invalid-0119",
+          "order_id": "ORD-0119",
+          "amount_cents": -100,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "invalid-0120",
+          "order_id": "ORD-0120",
+          "amount_cents": -100,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "base-0006",
+          "order_id": "ORD-0006",
+          "amount_cents": 10174,
+          "outcome": "rejected",
+          "reason": "event_id_conflict"
+        },
+        {
+          "event_id": "base-0007",
+          "order_id": "ORD-0007",
+          "amount_cents": 11553,
+          "outcome": "rejected",
+          "reason": "event_id_conflict"
+        },
+        {
+          "event_id": "base-0008",
+          "order_id": "ORD-0008",
+          "amount_cents": 12932,
+          "outcome": "rejected",
+          "reason": "event_id_conflict"
+        },
+        {
+          "event_id": "base-0009",
+          "order_id": "ORD-0009",
+          "amount_cents": 14311,
+          "outcome": "rejected",
+          "reason": "event_id_conflict"
+        },
+        {
+          "event_id": "unknown-0121",
+          "order_id": "UNKNOWN-0121",
+          "amount_cents": 9059,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "unknown-0122",
+          "order_id": "UNKNOWN-0122",
+          "amount_cents": 10438,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "unknown-0123",
+          "order_id": "UNKNOWN-0123",
+          "amount_cents": 11817,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "second-0010",
+          "order_id": "ORD-0010",
+          "amount_cents": 15590,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "second-0011",
+          "order_id": "ORD-0011",
+          "amount_cents": 16969,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "second-0012",
+          "order_id": "ORD-0012",
+          "amount_cents": 18348,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "second-0013",
+          "order_id": "ORD-0013",
+          "amount_cents": 19727,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0101",
+          "order_id": "ORD-0101",
+          "amount_cents": 4279,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0102",
+          "order_id": "ORD-0102",
+          "amount_cents": 5658,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0103",
+          "order_id": "ORD-0103",
+          "amount_cents": 7037,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0104",
+          "order_id": "ORD-0104",
+          "amount_cents": 8416,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0105",
+          "order_id": "ORD-0105",
+          "amount_cents": 9795,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0106",
+          "order_id": "ORD-0106",
+          "amount_cents": 11174,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0107",
+          "order_id": "ORD-0107",
+          "amount_cents": 12553,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0108",
+          "order_id": "ORD-0108",
+          "amount_cents": 13932,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0109",
+          "order_id": "ORD-0109",
+          "amount_cents": 15311,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0110",
+          "order_id": "ORD-0110",
+          "amount_cents": 16690,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0111",
+          "order_id": "ORD-0111",
+          "amount_cents": 18069,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0112",
+          "order_id": "ORD-0112",
+          "amount_cents": 19448,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0113",
+          "order_id": "ORD-0113",
+          "amount_cents": 20827,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0114",
+          "order_id": "ORD-0114",
+          "amount_cents": 22206,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0115",
+          "order_id": "ORD-0115",
+          "amount_cents": 23585,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0116",
+          "order_id": "ORD-0116",
+          "amount_cents": 2164,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0117",
+          "order_id": "ORD-0117",
+          "amount_cents": 3543,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0118",
+          "order_id": "ORD-0118",
+          "amount_cents": 4922,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0119",
+          "order_id": "ORD-0119",
+          "amount_cents": 6301,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        },
+        {
+          "event_id": "recovered-0120",
+          "order_id": "ORD-0120",
+          "amount_cents": 7680,
+          "outcome": "duplicate",
+          "reason": "exact_redelivery"
+        }
+      ]
+    }
+  ]
+}
