@@ -108,3 +108,23 @@ See [the incident runbook](docs/incident-runbook.md) for the investigation, quer
 ## Scope and limitations
 
 This is a local, single-currency, single-settlement-per-order model; partial payments, refunds, chargebacks, real transaction processing, distributed queues, and external message brokers are out of scope. SQLite serializes writes; the concurrency test is not a distributed performance benchmark. Recovery inputs are controlled fixture records, not a claim of resolving a real production defect. The committed dashboard replays a recorded synthetic run rather than streaming live traffic.
+
+## Local Validation and Dashboard Evidence
+
+All 12 Python tests and JavaScript dashboard tests passed on macOS.
+
+### Initial Incident
+100 of 120 orders reconciled, with a simulated settlement gap of $2,335.90.
+
+![Initial Incident](docs/screenshots/initial-incident.png)
+
+### Successful Recovery
+All 120 orders reconciled, reducing the simulated settlement gap to $0.00.
+
+![Successful Recovery](docs/screenshots/successful-recovery.png)
+
+### Replay Verification
+Reprocessed 146 deliveries without creating any additional settlements.
+
+![Replay Verification](docs/screenshots/replay-verification.png)
+
